@@ -1,0 +1,6 @@
+{
+  "name": "SU-IV S-IV JR Documentation System",
+  "description": "Department of General Surgery Government Theni Medical College & Hospital",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
